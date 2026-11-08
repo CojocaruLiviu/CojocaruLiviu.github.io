@@ -1,0 +1,58 @@
+# Cojocaru Liviu — Full Stack Developer (React / Node.js / PHP), Advanced AI user
+
+> Machine-readable CV. Online version: https://cojocaruliviu.github.io/ · PDF: https://cojocaruliviu.github.io/Cojocaru_Liviu_CV.pdf
+> Last updated: November 2026. Available in English, Romanian and Russian on the website.
+
+## Summary
+Full Stack Developer with 3+ years of experience building web applications (React, TypeScript, JavaScript, Node.js, PHP/Laravel), Telegram mini apps and Android apps. Works with REST API integrations and relational databases (PostgreSQL, SQL, Redis, Prisma). Uses AI tools at an advanced level in daily work: AI-assisted coding, prompt engineering, LLM API integration and workflow automation. Responsible, adaptable, delivers on time.
+
+## Contact
+- Name: Cojocaru Liviu
+- Location: Chișinău, Republic of Moldova
+- Email: liviucojocaruigor@gmail.com
+- Phone: +373 68 932 309
+- GitHub: https://github.com/CojocaruLiviu
+- LinkedIn: https://www.linkedin.com/in/liviu-cojocaru-768641288/
+- Languages: English, Romanian, Russian
+
+## Current position
+- Manager/Developer/QA at Panda Tour (travel company), Chișinău — February 24, 2026 – present
+
+## Work experience
+1. **Manager/Developer/QA — Panda Tour** (February 2026 – present)
+   - Development and support of the company's web solutions.
+   - Uses AI tools to speed up development and automate internal processes.
+2. **Full-Stack Developer, Web & Telegram apps — Freelance** (April 2025 – November 2025)
+   - Stack: React, TypeScript, JavaScript, PostgreSQL.
+   - Telegram application for renting and purchasing phone numbers.
+   - Web casino with modular elements: texts and images editable from the database without code changes.
+3. **Full-Stack Developer (React / PHP) — VenTechMedia** (February 2024 – March 2025)
+   - Company CRM: implemented the full back-end logic with roles/sub-roles.
+   - Large part of the front-end with MUI components and complex page logic.
+4. **Junior Java Developer — Unifun** (September 2023 – November 2023)
+   - Developed and supported functionality in Java on several projects.
+5. **Web Developer (Internship) — Halley Soft** (October 2022 – December 2022)
+   - Fixed issues in a text-editor web application (HTML + JavaScript).
+
+## Skills
+- Front-end: React (advanced), JavaScript (advanced), TypeScript, HTML/CSS (advanced), MUI
+- Back-end: PHP / Laravel (advanced), Node.js
+- Databases: SQL, PostgreSQL, Redis, Prisma, Firebase (advanced)
+- Mobile: Android Studio / Java (intermediate)
+- Other: C# / Unity (beginner), Appium (automated mobile testing), Telegram Mini Apps, Cloudflare Tunnel, crypto payments integration
+- AI (advanced): AI-assisted development, prompt engineering, LLM API integration, AI agents and automation
+- AI tools: ChatGPT, Claude, Claude Code, GitHub Copilot, Cursor, Gemini
+
+## Projects
+- **Telegram web app for purchasing numbers** — React, JavaScript, Prisma, Cloudflare API Tunnel. User database, crypto balance top-up, light/dark theme, RO/EN languages, configurable fees. https://github.com/CojocaruLiviu/RentBuyNumber
+- **Online school catalog** — Node.js, React. Student grades management and online grade viewing. https://github.com/GimnaziulCasunca/GimnaziulCasunca
+- **PHP Laravel web apps** — authentication, feedback/comments, CRUD with validation. https://github.com/CojocaruLiviu/PhpProj
+- **Taxi booking website** — HTML/CSS, JavaScript, PHP. Booking form sent to a Telegram bot, feedback, gallery, two languages. https://baduserlink.github.io/taxy/
+- **Android app with Firebase** — login, registration, photo upload. https://github.com/CojocaruLiviu/InstaLab
+- **Network web calculator** — HTML, JavaScript. https://github.com/mrspiderwick/mrspiderwicklk/tree/main
+- **Automated testing of mobile applications (bachelor's thesis)** — Appium, Java; automated testing of the MyBalti app with 3 testing tools. Thesis grade 10, overall GPA 9.11.
+
+## Education
+- **Bachelor's degree — Alecu Russo State University of Bălți (USARB)**, 2020 – 2023
+- **College — Centre of Excellence in Informatics and Information Technologies (CEITI), Chișinău**, 2016 – 2020
+- Gymnasium / high school, 2007 – 2016
