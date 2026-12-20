@@ -27,7 +27,7 @@ Full Stack Developer with 3+ years of experience building web applications (Reac
 2. **Full-Stack Developer, Web & Telegram apps — Freelance** (April 2025 – November 2025)
    - Stack: React, TypeScript, JavaScript, PostgreSQL.
    - Telegram Mini App for renting and buying virtual phone numbers (Prisma, PostgreSQL): user accounts, crypto top-ups, configurable fees, RO/EN, light/dark theme.
-   - Web casino with a modular content system: site texts and images managed from the database, without code changes.
+   - Web casino with a modular content system: site texts and images managed from Strapi CMS, without code changes.
 3. **Full-Stack Developer (React / PHP) — VenTechMedia** (February 2024 – March 2025)
    - Developed the company CRM end to end: entire PHP back-end with a role/sub-role permission system.
    - Large part of the React front-end with MUI components and complex page workflows.
