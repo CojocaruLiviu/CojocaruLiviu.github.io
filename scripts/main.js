@@ -1,8 +1,35 @@
 // Animations
-AOS.init({
-  anchorPlacement: 'top-left',
-  duration: 1000
-});
+// - anchorPlacement valid ('top-left' nu există în AOS → secțiunile de la finalul paginii rămâneau invizibile)
+// - offset mic + once: textul apare imediat ce intră în ecran și nu mai dispare
+// - refresh după încărcarea pozelor (lazy) și după schimbarea limbii, care mută pozițiile
+// - la capătul paginii (sau dacă AOS lipsește) tot ce a rămas ascuns se afișează
+(function () {
+  if (typeof AOS === 'undefined') {
+    document.querySelectorAll('[data-aos]').forEach(function (el) { el.removeAttribute('data-aos'); });
+    return;
+  }
+  AOS.init({ anchorPlacement: 'top-bottom', offset: 40, duration: 600, once: true });
+
+  var pending = false;
+  function refresh() {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(function () { pending = false; AOS.refresh(); });
+  }
+  function revealAtBottom() {
+    var bottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    if (!bottom) return;
+    document.querySelectorAll('[data-aos]:not(.aos-animate)').forEach(function (el) { el.classList.add('aos-animate'); });
+  }
+  window.addEventListener('load', refresh);
+  window.addEventListener('scroll', revealAtBottom, { passive: true });
+  window.addEventListener('resize', revealAtBottom);
+  Array.prototype.forEach.call(document.images, function (img) {
+    if (!img.complete) img.addEventListener('load', refresh, { once: true });
+  });
+  // textul tradus are altă lungime → pozițiile se schimbă
+  new MutationObserver(refresh).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+})();
 
 let mybutton = document.getElementById("myBtn");
 
