@@ -92,7 +92,7 @@
 }
   </script>
   <link rel="icon" href="./images/cv.ico">
-  <script src="https://apis.google.com/js/api.js"></script>
+  <link rel="preload" as="image" href="images/opt/header-background-1600.webp" imagesrcset="images/opt/header-background-800.webp 800w, images/opt/header-background-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin" />
   <link rel="preload" as="style"
     href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&amp;family=Roboto:wght@300;400;500;700&amp;display=swap" />
@@ -103,12 +103,12 @@
     <link rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&amp;family=Roboto:wght@300;400;500;700&amp;display=swap" />
   </noscript>
-  <link href="css/font-awesome/css/all.min.css?ver=1.2.1" rel="stylesheet">
+  <link href="css/font-awesome/css/all.min.css?ver=1.2.2" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="css/font-awesome/css/all.min.css?ver=1.2.2" rel="stylesheet"></noscript>
   <link href="css/mdb.min.css?ver=1.2.1" rel="stylesheet">
   <link href="css/aos.css?ver=1.2.1" rel="stylesheet">
   <link href="css/main.css?ver=1.4.0" rel="stylesheet">
-  <link rel="stylesheet" href="https://rawgit.com/LeshikJanz/libraries/master/Bootstrap/baguetteBox.min.css">
-  <link rel="stylesheet" href="https://unpkg.com/baguettebox.js@1.11.1/dist/baguetteBox.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/baguettebox.js@1.11.1/dist/baguetteBox.min.css" media="print" onload="this.media='all'">
 
   <noscript>
     <style type="text/css">
@@ -169,10 +169,10 @@
       <div class="resume-container">
         <div class="shadow-1-strong bg-white my-5" id="intro">
           <div class="bg-info text-white">
-            <div class="cover bg-image"><img src="images/header-background.jpg" />
+            <div class="cover bg-image"><img src="images/opt/header-background-1600.webp" srcset="images/opt/header-background-800.webp 800w, images/opt/header-background-1600.webp 1600w" sizes="100vw" width="1600" height="685" alt="" fetchpriority="high" decoding="async" />
               <div class="mask" style="background-color: rgba(0, 0, 0, 0.7);backdrop-filter: blur(2px);">
                 <div class="text-center p-5">
-                  <div class="avatar p-1"><img class="img-thumbnail shadow-2-strong" src="images/avatar.jpg" alt="Cojocaru Liviu - Full Stack Developer" width="160"
+                  <div class="avatar p-1"><img class="img-thumbnail shadow-2-strong" src="images/opt/avatar-320.webp" alt="Cojocaru Liviu - Full Stack Developer" width="160"
                       height="160" /></div>
                   <div class="header-bio mt-3">
                     <div data-aos="zoom-in" data-aos-delay="0">
@@ -518,20 +518,20 @@
           <div class="row g-0">
             <div class="col-md-6">
               <div class="tz-gallery">
-                <a href="images/bm-persons.jpg" data-title="Birthday Manager: people list">
-                  <img class="img-fluid" src="images/bm-persons.jpg" width="165" height="357" loading="lazy"
+                <a href="images/opt/bm-persons-full.webp" data-title="Birthday Manager: people list">
+                  <img class="img-fluid" src="images/opt/bm-persons.webp" width="165" height="357" loading="lazy"
                     alt="Birthday Manager: people list with countdown and reminder status" />
                 </a>
-                <a href="images/bm-mobile-dark.jpg" data-title="Birthday Manager: dashboard, dark theme">
-                  <img class="img-fluid" src="images/bm-mobile-dark.jpg" width="165" height="357" loading="lazy"
+                <a href="images/opt/bm-mobile-dark-full.webp" data-title="Birthday Manager: dashboard, dark theme">
+                  <img class="img-fluid" src="images/opt/bm-mobile-dark.webp" width="165" height="357" loading="lazy"
                     alt="Birthday Manager: dashboard in dark theme" />
                 </a>
-                <a href="images/bm-settings.jpg" data-title="Birthday Manager: notification settings">
-                  <img class="img-fluid" src="images/bm-settings.jpg" width="165" height="357" loading="lazy"
+                <a href="images/opt/bm-settings-full.webp" data-title="Birthday Manager: notification settings">
+                  <img class="img-fluid" src="images/opt/bm-settings.webp" width="165" height="357" loading="lazy"
                     alt="Birthday Manager: notification time, timezone and day-before reminder" />
                 </a>
-                <a href="images/bm-dashboard.jpg" data-title="Birthday Manager: desktop dashboard">
-                  <img class="img-fluid" src="images/bm-dashboard.jpg" width="510" height="281" loading="lazy"
+                <a href="images/opt/bm-dashboard-full.webp" data-title="Birthday Manager: desktop dashboard">
+                  <img class="img-fluid" src="images/opt/bm-dashboard.webp" width="510" height="281" loading="lazy"
                     alt="Birthday Manager: desktop dashboard" />
                 </a>
               </div>
@@ -564,16 +564,16 @@
             </div>
             <div class="col-md-6">
               <div class="tz-gallery">
-                <a href="images/3.png"
+                <a href="images/opt/3-full.webp"
                   data-title="Web Calculator Network">
-                  <img class="img-fluid" src="images/3.png" width="165" height="500" />
+                  <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/3.webp" width="165" height="500" />
                 </a>
-                <a href="images/7.png"
+                <a href="images/opt/7-full.webp"
                   data-title="Web Calculator Network">
-                  <img class="img-fluid" src="images/7.png" width="165" height="500" />
+                  <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/7.webp" width="165" height="500" />
                 </a>
-                <a href="images/11.png" data-title="Web Calculator Network">
-                  <img class="img-fluid" src="images/11.png" width="165" height="500" />
+                <a href="images/opt/11-full.webp" data-title="Web Calculator Network">
+                  <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/11.webp" width="165" height="500" />
                 </a>
               </div>
             </div>
@@ -584,8 +584,8 @@
             <div class="row g-0">
               <div class="col-md-6">
                 <div class="tz-gallery">
-                  <a href="images/webCalc.png" data-title="Web Calculator Network">
-                    <img class="img-fluid" src="images/webCalc.png" alt="Web Calculator" width="500" height="500" />
+                  <a href="images/opt/webCalc-full.webp" data-title="Web Calculator Network">
+                    <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/webCalc.webp" alt="Web Calculator" width="500" height="500" />
                   </a>
                 </div>
               </div>
@@ -612,16 +612,16 @@
               </div>
               <div class="col-md-6">
                 <div class="tz-gallery">
-                  <a href="images/screen_app1.jpg"
+                  <a href="images/opt/screen_app1-full.webp"
                     data-title="Web Calculator Network">
-                    <img class="img-fluid" src="images/screen_app1.jpg" width="165" height="500" />
+                    <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/screen_app1.webp" width="165" height="500" />
                   </a>
-                  <a href="images/screen_app2.jpg"
+                  <a href="images/opt/screen_app2-full.webp"
                     data-title="Web Calculator Network">
-                    <img class="img-fluid" src="images/screen_app2.jpg" width="165" height="500" />
+                    <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/screen_app2.webp" width="165" height="500" />
                   </a>
-                  <a href="images/screen_app.jpg" data-title="Web Calculator Network">
-                    <img class="img-fluid" src="images/screen_app.jpg" width="165" height="500" />
+                  <a href="images/opt/screen_app-full.webp" data-title="Web Calculator Network">
+                    <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/screen_app.webp" width="165" height="500" />
                   </a>
                 </div>
               </div>
@@ -629,8 +629,8 @@
             <div class="row g-0">
               <div class="col-md-6">
                 <div class="tz-gallery">
-                  <a href="images/appium.png" data-title="Web Calculator Network">
-                    <img class="img-fluid" src="images/appium.png" alt="Web Calculator Network" width="450"
+                  <a href="images/opt/appium-full.webp" data-title="Web Calculator Network">
+                    <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/appium.webp" alt="Web Calculator Network" width="450"
                       height="500" />
                   </a>
                 </div>
@@ -668,16 +668,16 @@
             </div>
             <div class="col-md-6">
               <div class="tz-gallery">
-                <a href="images/gc-public.jpg" data-title="Gimnaziul Cașunca: grades by IDNP">
-                  <img class="img-fluid" src="images/gc-public.jpg" width="550" height="370" loading="lazy"
+                <a href="images/opt/gc-public-full.webp" data-title="Gimnaziul Cașunca: grades by IDNP">
+                  <img class="img-fluid" src="images/opt/gc-public.webp" width="550" height="370" loading="lazy"
                     alt="Gimnaziul Cașunca: public grades page for the demo IDNP" />
                 </a>
-                <a href="images/gc-mobile.jpg" data-title="Gimnaziul Cașunca: mobile view">
-                  <img class="img-fluid" src="images/gc-mobile.jpg" width="250" height="280" loading="lazy"
+                <a href="images/opt/gc-mobile-full.webp" data-title="Gimnaziul Cașunca: mobile view">
+                  <img class="img-fluid" src="images/opt/gc-mobile.webp" width="250" height="280" loading="lazy"
                     alt="Gimnaziul Cașunca: grades page on mobile" />
                 </a>
-                <a href="images/gc-admin.jpg" data-title="Gimnaziul Cașunca: administration">
-                  <img class="img-fluid" src="images/gc-admin.jpg" width="250" height="168" loading="lazy"
+                <a href="images/opt/gc-admin-full.webp" data-title="Gimnaziul Cașunca: administration">
+                  <img class="img-fluid" src="images/opt/gc-admin.webp" width="250" height="168" loading="lazy"
                     alt="Gimnaziul Cașunca: administration page" />
                 </a>
               </div>
@@ -686,14 +686,14 @@
           <div class="row g-0">
             <div class="col-md-6">
               <div class="tz-gallery">
-                <a href="images/crud.png" data-title="Web Calculator Network">
-                  <img class="img-fluid" src="images/crud.png" width="500" height="500" />
+                <a href="images/opt/crud-full.webp" data-title="Web Calculator Network">
+                  <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/crud.webp" width="500" height="500" />
                 </a>
-                <a href="images/RegisterPage.png" data-title="Web Calculator Network">
-                  <img class="img-fluid" src="images/RegisterPage.png" width="250" height="500" />
+                <a href="images/opt/RegisterPage-full.webp" data-title="Web Calculator Network">
+                  <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/RegisterPage.webp" width="250" height="500" />
                 </a>
-                <a href="images/FeedbackFrom.png" data-title="Web Calculator Network">
-                  <img class="img-fluid" src="images/FeedbackFrom.png" width="250" height="500" />
+                <a href="images/opt/FeedbackFrom-full.webp" data-title="Web Calculator Network">
+                  <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/FeedbackFrom.webp" width="250" height="500" />
                 </a>
               </div>
             </div>
@@ -726,14 +726,14 @@
             </div>
             <div class="col-md-6">
               <div class="tz-gallery">
-                <a href="images/imagefirst.png" data-title="Web Calculator Network">
-                  <img class="img-fluid" src="images/imagefirst.png" width="550" height="500" />
+                <a href="images/opt/imagefirst-full.webp" data-title="Web Calculator Network">
+                  <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/imagefirst.webp" width="550" height="500" />
                 </a>
-                <a href="images/taxi2.png" data-title="Web Calculator Network">
-                  <img class="img-fluid" src="images/taxi2.png" width="250" height="500" />
+                <a href="images/opt/taxi2-full.webp" data-title="Web Calculator Network">
+                  <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/taxi2.webp" width="250" height="500" />
                 </a>
-                <a href="images/taxi3.png" data-title="Web Calculator Network">
-                  <img class="img-fluid" src="images/taxi3.png" width="250" height="500" />
+                <a href="images/opt/taxi3-full.webp" data-title="Web Calculator Network">
+                  <img loading="lazy" decoding="async" class="img-fluid" src="images/opt/taxi3.webp" width="250" height="500" />
                 </a>
               </div>
             </div>
