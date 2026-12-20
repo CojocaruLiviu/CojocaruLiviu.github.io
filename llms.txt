@@ -45,7 +45,7 @@ Full Stack Developer with 3+ years of experience building web applications (Reac
 
 ## Projects
 - **Telegram web app for purchasing numbers** — React, JavaScript, Prisma, Cloudflare API Tunnel. User database, crypto balance top-up, light/dark theme, RO/EN languages, configurable fees. https://github.com/CojocaruLiviu/RentBuyNumber
-- **Online school catalog** — Node.js, React. Student grades management and online grade viewing. https://github.com/GimnaziulCasunca/GimnaziulCasunca
+- **Online school catalog (Gimnaziul Cașunca)** — React + Vite, Node.js + Express, MongoDB, Vercel. Grade book in use at the school: public grades and averages for both semesters by IDNP, teacher/admin roles (JWT), CSV import/export, school-year closing with undo, rate limiting. Live: https://gimnaziulcasunca.vercel.app/ (demo IDNP without login: 1234567890123). Code: https://github.com/Gimnaziul-Casunca/GimnaziulCasunca
 - **PHP Laravel web apps** — authentication, feedback/comments, CRUD with validation. https://github.com/CojocaruLiviu/PhpProj
 - **Taxi booking website** — HTML/CSS, JavaScript, PHP. Booking form sent to a Telegram bot, feedback, gallery, two languages. https://baduserlink.github.io/taxy/
 - **Android app with Firebase** — login, registration, photo upload. https://github.com/CojocaruLiviu/InstaLab
