@@ -37,7 +37,7 @@ Full Stack Developer with 3+ years of experience building web applications (Reac
 ## Skills
 - Front-end: React (advanced), JavaScript (advanced), TypeScript, HTML/CSS (advanced), MUI
 - Back-end: PHP / Laravel (advanced), Node.js
-- Databases: SQL, PostgreSQL, Redis, Prisma, Firebase (advanced)
+- Databases: SQL, PostgreSQL, Supabase, Redis, Prisma, Firebase (advanced)
 - Mobile: Android Studio / Java (intermediate)
 - Other: C# / Unity (beginner), Appium (automated mobile testing), Telegram Mini Apps, Cloudflare Tunnel, crypto payments integration
 - AI (advanced): AI-assisted development, prompt engineering, LLM API integration, AI agents and automation
@@ -45,6 +45,7 @@ Full Stack Developer with 3+ years of experience building web applications (Reac
 
 ## Projects
 - **Telegram web app for purchasing numbers** — React, JavaScript, Prisma, Cloudflare API Tunnel. User database, crypto balance top-up, light/dark theme, RO/EN languages, configurable fees. https://github.com/CojocaruLiviu/RentBuyNumber
+- **Birthday Manager (Telegram Mini App + bot)** — Next.js 16, React 19, TypeScript, Tailwind, Supabase (PostgreSQL + RLS), Vercel + Vercel Cron, Telegram Bot API, Upstash Redis, Vitest. Birthday tracker inside Telegram and in the browser: automatic Telegram message on the day at a chosen time (timezone/DST-aware), optional day-before reminder, "Repeat in X h" button, dashboard, search/sort/filters, CSV export, RO/RU/EN, light/dark theme; initData HMAC auth, rate limits, per-account quotas. Private repository (code on request).
 - **Online school catalog (Gimnaziul Cașunca)** — React + Vite, Node.js + Express, MongoDB, Vercel. Grade book in use at the school: public grades and averages for both semesters by IDNP, teacher/admin roles (JWT), CSV import/export, school-year closing with undo, rate limiting. Live: https://gimnaziulcasunca.vercel.app/ (demo IDNP without login: 1234567890123). Code: https://github.com/Gimnaziul-Casunca/GimnaziulCasunca
 - **PHP Laravel web apps** — authentication, feedback/comments, CRUD with validation. https://github.com/CojocaruLiviu/PhpProj
 - **Taxi booking website** — HTML/CSS, JavaScript, PHP. Booking form sent to a Telegram bot, feedback, gallery, two languages. https://baduserlink.github.io/taxy/
